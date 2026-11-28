@@ -23,19 +23,6 @@
 		</state>
 		<!--The list of transitions.-->
 		<transition>
-			<from>0</from>
-			<to>1</to>
-			<read tape="1">c</read>
-			<write tape="1">c</write>
-			<move tape="1">R</move>
-			<read tape="2"/>
-			<write tape="2"/>
-			<move tape="2">S</move>
-			<read tape="3"/>
-			<write tape="3"/>
-			<move tape="3">S</move>
-		</transition>
-		<transition>
 			<from>2</from>
 			<to>2</to>
 			<read tape="1">0</read>
@@ -111,6 +98,32 @@
 			<move tape="2">L</move>
 			<read tape="3">1</read>
 			<write tape="3">1</write>
+			<move tape="3">S</move>
+		</transition>
+		<transition>
+			<from>2</from>
+			<to>3</to>
+			<read tape="1">c</read>
+			<write tape="1">c</write>
+			<move tape="1">S</move>
+			<read tape="2"/>
+			<write tape="2">1</write>
+			<move tape="2">S</move>
+			<read tape="3">1</read>
+			<write tape="3"/>
+			<move tape="3">S</move>
+		</transition>
+		<transition>
+			<from>0</from>
+			<to>1</to>
+			<read tape="1">c</read>
+			<write tape="1">c</write>
+			<move tape="1">R</move>
+			<read tape="2"/>
+			<write tape="2"/>
+			<move tape="2">S</move>
+			<read tape="3"/>
+			<write tape="3"/>
 			<move tape="3">S</move>
 		</transition>
 		<transition>
@@ -141,19 +154,6 @@
 		</transition>
 		<transition>
 			<from>2</from>
-			<to>3</to>
-			<read tape="1">c</read>
-			<write tape="1"/>
-			<move tape="1">S</move>
-			<read tape="2"/>
-			<write tape="2"/>
-			<move tape="2">S</move>
-			<read tape="3"/>
-			<write tape="3"/>
-			<move tape="3">S</move>
-		</transition>
-		<transition>
-			<from>2</from>
 			<to>2</to>
 			<read tape="1">1</read>
 			<write tape="1"/>
@@ -167,51 +167,12 @@
 		</transition>
 		<transition>
 			<from>1</from>
-			<to>2</to>
-			<read tape="1">0</read>
-			<write tape="1">0</write>
+			<to>3</to>
+			<read tape="1">c</read>
+			<write tape="1">c</write>
 			<move tape="1">S</move>
-			<read tape="2">0</read>
+			<read tape="2"/>
 			<write tape="2">0</write>
-			<move tape="2">S</move>
-			<read tape="3"/>
-			<write tape="3"/>
-			<move tape="3">S</move>
-		</transition>
-		<transition>
-			<from>1</from>
-			<to>2</to>
-			<read tape="1">0</read>
-			<write tape="1">0</write>
-			<move tape="1">S</move>
-			<read tape="2">1</read>
-			<write tape="2">1</write>
-			<move tape="2">S</move>
-			<read tape="3"/>
-			<write tape="3"/>
-			<move tape="3">S</move>
-		</transition>
-		<transition>
-			<from>1</from>
-			<to>2</to>
-			<read tape="1">1</read>
-			<write tape="1">1</write>
-			<move tape="1">S</move>
-			<read tape="2">0</read>
-			<write tape="2">0</write>
-			<move tape="2">S</move>
-			<read tape="3"/>
-			<write tape="3"/>
-			<move tape="3">S</move>
-		</transition>
-		<transition>
-			<from>1</from>
-			<to>2</to>
-			<read tape="1">1</read>
-			<write tape="1">1</write>
-			<move tape="1">S</move>
-			<read tape="2">1</read>
-			<write tape="2">1</write>
 			<move tape="2">S</move>
 			<read tape="3"/>
 			<write tape="3"/>
@@ -245,6 +206,19 @@
 		</transition>
 		<transition>
 			<from>2</from>
+			<to>3</to>
+			<read tape="1">c</read>
+			<write tape="1"/>
+			<move tape="1">S</move>
+			<read tape="2"/>
+			<write tape="2"/>
+			<move tape="2">S</move>
+			<read tape="3"/>
+			<write tape="3"/>
+			<move tape="3">S</move>
+		</transition>
+		<transition>
+			<from>2</from>
 			<to>2</to>
 			<read tape="1">c</read>
 			<write tape="1">c</write>
@@ -253,32 +227,6 @@
 			<write tape="2">1</write>
 			<move tape="2">L</move>
 			<read tape="3">1</read>
-			<write tape="3"/>
-			<move tape="3">S</move>
-		</transition>
-		<transition>
-			<from>0</from>
-			<to>3</to>
-			<read tape="1"/>
-			<write tape="1"/>
-			<move tape="1">S</move>
-			<read tape="2"/>
-			<write tape="2">0</write>
-			<move tape="2">S</move>
-			<read tape="3"/>
-			<write tape="3"/>
-			<move tape="3">S</move>
-		</transition>
-		<transition>
-			<from>1</from>
-			<to>3</to>
-			<read tape="1">c</read>
-			<write tape="1">c</write>
-			<move tape="1">S</move>
-			<read tape="2"/>
-			<write tape="2">0</write>
-			<move tape="2">S</move>
-			<read tape="3"/>
 			<write tape="3"/>
 			<move tape="3">S</move>
 		</transition>
@@ -292,19 +240,6 @@
 			<write tape="2">1</write>
 			<move tape="2">L</move>
 			<read tape="3"/>
-			<write tape="3"/>
-			<move tape="3">S</move>
-		</transition>
-		<transition>
-			<from>2</from>
-			<to>3</to>
-			<read tape="1">c</read>
-			<write tape="1">c</write>
-			<move tape="1">S</move>
-			<read tape="2"/>
-			<write tape="2">1</write>
-			<move tape="2">S</move>
-			<read tape="3">1</read>
 			<write tape="3"/>
 			<move tape="3">S</move>
 		</transition>
@@ -348,40 +283,14 @@
 			<move tape="3">S</move>
 		</transition>
 		<transition>
-			<from>1</from>
-			<to>1</to>
+			<from>0</from>
+			<to>3</to>
 			<read tape="1"/>
 			<write tape="1"/>
-			<move tape="1">L</move>
+			<move tape="1">S</move>
 			<read tape="2"/>
-			<write tape="2"/>
-			<move tape="2">L</move>
-			<read tape="3"/>
-			<write tape="3"/>
-			<move tape="3">S</move>
-		</transition>
-		<transition>
-			<from>2</from>
-			<to>2</to>
-			<read tape="1">c</read>
-			<write tape="1">c</write>
-			<move tape="1">S</move>
-			<read tape="2">1</read>
-			<write tape="2">1</write>
-			<move tape="2">L</move>
-			<read tape="3"/>
-			<write tape="3"/>
-			<move tape="3">S</move>
-		</transition>
-		<transition>
-			<from>2</from>
-			<to>2</to>
-			<read tape="1">c</read>
-			<write tape="1">c</write>
-			<move tape="1">S</move>
-			<read tape="2">0</read>
 			<write tape="2">0</write>
-			<move tape="2">L</move>
+			<move tape="2">S</move>
 			<read tape="3"/>
 			<write tape="3"/>
 			<move tape="3">S</move>
@@ -408,6 +317,32 @@
 			<read tape="2">1</read>
 			<write tape="2">1</write>
 			<move tape="2">S</move>
+			<read tape="3"/>
+			<write tape="3"/>
+			<move tape="3">S</move>
+		</transition>
+		<transition>
+			<from>2</from>
+			<to>2</to>
+			<read tape="1">c</read>
+			<write tape="1">c</write>
+			<move tape="1">S</move>
+			<read tape="2">1</read>
+			<write tape="2">1</write>
+			<move tape="2">L</move>
+			<read tape="3"/>
+			<write tape="3"/>
+			<move tape="3">S</move>
+		</transition>
+		<transition>
+			<from>2</from>
+			<to>2</to>
+			<read tape="1">c</read>
+			<write tape="1">c</write>
+			<move tape="1">S</move>
+			<read tape="2">0</read>
+			<write tape="2">0</write>
+			<move tape="2">L</move>
 			<read tape="3"/>
 			<write tape="3"/>
 			<move tape="3">S</move>
@@ -423,6 +358,19 @@
 			<move tape="2">L</move>
 			<read tape="3">1</read>
 			<write tape="3">1</write>
+			<move tape="3">S</move>
+		</transition>
+		<transition>
+			<from>1</from>
+			<to>2</to>
+			<read tape="1"/>
+			<write tape="1"/>
+			<move tape="1">L</move>
+			<read tape="2"/>
+			<write tape="2"/>
+			<move tape="2">L</move>
+			<read tape="3"/>
+			<write tape="3"/>
 			<move tape="3">S</move>
 		</transition>
 		<transition>
